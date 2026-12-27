@@ -1,5 +1,9 @@
 # kmodel
 
+> [!IMPORTANT]
+> **kmodel は [KintoneNetLibrary](https://github.com/k14a/KintoneNetLibrary) の [`tools/kmodel`](https://github.com/k14a/KintoneNetLibrary/tree/develop/tools/kmodel) に移動しました。**
+> このリポジトリは更新しません。最新のソースと使い方は移動先を、不具合の報告は [KintoneNetLibrary の Issue](https://github.com/k14a/KintoneNetLibrary/issues) を使ってください。
+
 Kintone の metadata.json / fields.json をシームレスに扱う CLI ツール。複数の言語（C#、Python、TypeScript、Go、Java）へのコード生成、raw metadata のエクスポート、メタデータの差分検出を支援します。
 
 ---
